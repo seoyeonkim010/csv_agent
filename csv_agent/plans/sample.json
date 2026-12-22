@@ -1,0 +1,55 @@
+{
+  "steps": [
+    {
+      "op": "derive_columns",
+      "derive": [
+        {
+          "new_column": "yield",
+          "type": "arithmetic",
+          "operation": "divide",
+          "left": {
+            "type": "column",
+            "value": "pass_count"
+          },
+          "right": {
+            "type": "column",
+            "value": "tested_count"
+          }
+        }
+      ]
+    },
+    {
+      "op": "group_and_aggregate",
+      "group_by": [
+        "test_program"
+      ],
+      "metrics": [
+        {
+          "function": "mean",
+          "column": "yield",
+          "as": "avg_yield"
+        }
+      ]
+    },
+    {
+      "op": "sort_rows",
+      "sort_by": [
+        {
+          "column": "avg_yield",
+          "direction": "desc"
+        }
+      ]
+    },
+    {
+      "op": "limit_rows",
+      "k": 1
+    },
+    {
+      "op": "select_columns",
+      "columns": [
+        "test_program",
+        "avg_yield"
+      ]
+    }
+  ]
+}

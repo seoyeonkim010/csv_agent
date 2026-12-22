@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #07111f;
+  --bg-soft: rgba(9, 21, 38, 0.78);
+  --panel: rgba(10, 24, 43, 0.88);
+  --panel-strong: rgba(14, 32, 56, 0.96);
+  --line: rgba(163, 194, 255, 0.14);
+  --text: #ecf4ff;
+  --muted: #8ca4c8;
+  --accent: #4dd0b3;
+  --accent-2: #f8b84e;
+  --accent-3: #7aa2ff;
+  --danger: #ff8f8f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background:
+    radial-gradient(circle at top left, rgba(77, 208, 179, 0.16), transparent 34%),
+    radial-gradient(circle at top right, rgba(122, 162, 255, 0.18), transparent 30%),
+    linear-gradient(180deg, #08111d 0%, #0b1830 100%);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  font-family: var(--font-space-grotesk), sans-serif;
+  background:
+    radial-gradient(circle at 20% 0%, rgba(248, 184, 78, 0.09), transparent 24%),
+    linear-gradient(180deg, rgba(5, 13, 24, 0.25), rgba(5, 13, 24, 0.25));
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.mono {
+  font-family: var(--font-plex-mono), monospace;
+}

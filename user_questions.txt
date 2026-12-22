@@ -1,0 +1,5 @@
+Which test_program has the highest average yield?
+Show me a weekly yield trend chart for test program TP_A
+Show me a daily yield trend chart for test program TP_A
+show me the daily yield trend for every test program
+show me the weekly yield trend for every test program
